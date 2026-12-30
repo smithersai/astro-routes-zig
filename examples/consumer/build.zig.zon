@@ -1,0 +1,10 @@
+.{
+    .name = .astro_consumer,
+    .version = "0.0.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xde2b6f7f926391c7,
+    .dependencies = .{
+        .astro_routes = .{ .path = "../astro-routes-zig" },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "main.zig" },
+}

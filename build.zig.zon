@@ -1,0 +1,13 @@
+.{
+    .name = .astro_routes,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xd1545412fd2ca647,
+    .dependencies = .{
+        .node_path = .{
+            .url = "https://github.com/smithersai/node-path-zig/archive/a02ce9a0a51dfc0e0b524fe789bb86c73ceba554.tar.gz",
+            .hash = "node_path-0.1.0-TO7dmT6AAADOq9sa0ri7OvKVxcI4uTBW2eDk3i3pc9q7",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "LICENSE", "README.md", "CHANGELOG.md" },
+}
