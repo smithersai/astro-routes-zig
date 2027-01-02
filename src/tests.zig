@@ -44,6 +44,9 @@ test "endpoints keep physical names and use a word suffix test on URLs" {
     try check(.{ .pathname = "/v1/status.json", .type = .endpoint, .trailingSlash = .always }, "/v1/status.json", "v1/status.json");
     try check(.{ .pathname = "/.hidden", .type = .endpoint, .trailingSlash = .always }, "/.hidden/", ".hidden");
     try check(.{ .pathname = "/feed.x-ml", .type = .endpoint, .trailingSlash = .always }, "/feed.x-ml/", "feed.x-ml");
+    try check(.{ .pathname = "/a.b/.feed.xml", .type = .endpoint, .trailingSlash = .always }, "/a.b/.feed.xml", "a.b/.feed.xml");
+    try check(.{ .pathname = "/a.b/noext", .type = .endpoint, .trailingSlash = .always }, "/a.b/noext/", "a.b/noext");
+    try check(.{ .pathname = "/a.b/feed.", .type = .endpoint, .trailingSlash = .always }, "/a.b/feed./", "a.b/feed.");
     try check(.{ .pathname = "/feed.v_2", .type = .endpoint, .trailingSlash = .always }, "/feed.v_2", "feed.v_2");
 }
 

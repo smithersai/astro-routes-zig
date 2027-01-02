@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Use the shared Node path 0.2.0 archive for route extensions.
+
 ## 0.1.0
 
 - Plan static pages, redirects, fallbacks and endpoints from expanded Astro routes.

@@ -8,7 +8,7 @@ Keep Astro for discovering routes, expanding parameters and rendering.
 
 Use Linux x86-64 with Git and Zig 0.17.1. Start in an empty directory.
 The first build fetches the pinned public
-[node-path-zig](https://github.com/smithersai/node-path-zig/tree/a02ce9a0a51dfc0e0b524fe789bb86c73ceba554)
+[node-path-zig](https://github.com/smithersai/node-path-zig/tree/f27e6df2d1c7637bb30be171d43eca716bf5160a)
 dependency. The resulting program needs no JavaScript runtime.
 
 ```sh
